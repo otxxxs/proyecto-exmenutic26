@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financiera Paraguayo Japonesa S.A.E.C.A. | Casa Matriz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.svg" alt="Logotipo de Financiera Paraguayo Japonesa" width="160">
+    <h1>Financiera Paraguayo Japonesa</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#presentacion">Presentación</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#tarifas">Tarifas y horarios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="presentacion">
+      <h2>Presentación ejecutiva</h2>
+      <article>
+        <h3>Quiénes somos</h3>
+        <p>Financiera Paraguayo Japonesa es una entidad financiera con casa matriz en Asunción, orientada a brindar soluciones de crédito y ahorro a personas y empresas del Paraguay.</p>
+      </article>
+      <article>
+        <h3>Propuesta de valor</h3>
+        <p>Atención cercana, procesos claros y productos financieros accesibles, respaldados por controles internos y cumplimiento normativo.</p>
+      </article>
+    </section>
+
+    <section id="servicios">
+      <h2>Catálogo de servicios</h2>
+      <ul class="contenedor-tarjetas">
+        <li>
+          <article class="tarjeta">
+            <img src="img/servicio1.svg" alt="Ilustración de una tarjeta, que representa los créditos personales" width="300">
+            <h3>Créditos personales</h3>
+            <p>Financiamiento para consumo, con plazos y cuotas acordes al perfil del cliente.</p>
+          </article>
+        </li>
+        <li>
+          <article class="tarjeta">
+            <img src="img/servicio2.svg" alt="Ilustración de edificios, que representa los créditos para empresas" width="300">
+            <h3>Créditos para empresas</h3>
+            <p>Capital de trabajo e inversión para comercios y pequeñas empresas.</p>
+          </article>
+        </li>
+        <li>
+          <article class="tarjeta">
+            <img src="img/servicio3.svg" alt="Ilustración de monedas apiladas, que representa los ahorros y depósitos" width="300">
+            <h3>Ahorros y depósitos</h3>
+            <p>Alternativas de ahorro a plazo para hacer crecer su dinero.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="tarifas">
+      <h2>Horarios de atención y tarifas</h2>
+      <article>
+        <table>
+          <caption>Horarios de atención en casa matriz</caption>
+          <thead>
+            <tr>
+              <th scope="col">Día</th>
+              <th scope="col">Horario</th>
+              <th scope="col">Tipo de atención</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lunes a viernes</th>
+              <td>08:15 a 17:30 hs</td>
+              <td>Atención presencial</td>
+            </tr>
+            <tr>
+              <th scope="row">Sábado, domingo y feriados</th>
+              <td>Cerrado</td>
+              <td>Sin atención</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <address>
+        Casa Matriz — Avda. República Argentina, Asunción, Paraguay
+      </address>
+
+      <form class="formulario" action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST">
+        <h3>Envíenos su consulta</h3>
+
+        <label for="nombre">Nombre y apellido</label>
+        <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name">
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" required minlength="7" pattern="[0-9+ ()-]{7,}" placeholder="0981 123 456" autocomplete="tel">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required minlength="10"></textarea>
+
+        <button type="submit">Enviar consulta</button>
+      </form>
+
+      <div class="mapa">
+        <iframe
+          title="Ubicación de Financiera Paraguayo Japonesa, Casa Matriz"
+          src="https://www.google.com/maps?q=Financiera+Paraguayo+Japonesa+Casa+Matriz+Asunci%C3%B3n+Paraguay&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Financiera Paraguayo Japonesa — Casa Matriz, Avda. República Argentina, Asunción, Paraguay.</p>
+    <p>&copy; 2026 Financiera Paraguayo Japonesa. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
