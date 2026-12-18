@@ -1,7 +1,7 @@
 /* ===== Paleta corporativa (tomada del logotipo) ===== */
 :root {
-  --color-primario: #1f4e79;
-  --color-secundario: #f2b84b;
+  --color-primario: #0f3d3e;
+  --color-secundario: #e2b659;
   --fondo: #f4f7fb;
   --texto: #1d2733;
   --blanco: #ffffff;
@@ -180,6 +180,15 @@ tbody tr:nth-child(even) {
 /* ===== Contacto ===== */
 address {
   font-style: normal;
+}
+
+/* ===== Aviso de seguridad ===== */
+.aviso-seguridad {
+  background-color: var(--fila-alterna);
+  border-left: 4px solid var(--color-primario);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 12px;
 }
 
 /* ===== Pie ===== */
